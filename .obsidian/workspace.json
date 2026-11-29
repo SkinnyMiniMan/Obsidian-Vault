@@ -11,14 +11,12 @@
             "id": "3c681b37c50d5a8a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "Letnik 1/Semester 1/Programiranje 1/Predavanje 3.md",
-                "mode": "source",
-                "source": false
+                "file": "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 4.excalidraw.md"
               },
-              "icon": "lucide-file",
-              "title": "Predavanje 3"
+              "icon": "excalidraw-icon",
+              "title": "Predavanje 4.excalidraw"
             }
           }
         ]
@@ -194,6 +192,12 @@
   },
   "active": "3c681b37c50d5a8a",
   "lastOpenFiles": [
+    "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 3.md",
+    "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 4.excalidraw.md",
+    "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 2.md",
+    "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 1.md",
+    "Letnik 1/Semester 1/Računalniška arhitektura/Von Neumonov model.canvas",
+    "Letnik 1/Semester 1/Programiranje 1/Predavanje 3.md",
     "Letnik 1/Semester 1/Programiranje 1/Predavanje 4.md",
     "Letnik 1/Semester 1/Programiranje 1/Predavanje 5.md",
     "Letnik 1/Semester 1/Programiranje 1/Predavanje 6.md",
@@ -217,8 +221,6 @@
     "Pasted image 20261116155939.png",
     "Pasted image 20261116155925.png",
     "Pasted image 20261116155901.png",
-    "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 2.md",
-    "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 3.md",
     "Pasted image 20261116153346.png",
     "Ra/1794491418127_Screenshot_20261112-144643~2.jpg",
     "Ra/1794491411112_Screenshot_20261112-144749~2.jpg",
@@ -229,9 +231,6 @@
     "Letnik 1/Semester 1/Matematika/Vaje 5.excalidraw.md",
     "Letnik 1/Semester 1/Matematika/Predavanje 6.excalidraw.md",
     "Letnik 1/Semester 1/Diskretne structure/Vaja 6.excalidraw.md",
-    "Letnik 1/Semester 1/Diskretne structure/Predavanje 6.excalidraw.md",
-    "Letnik 1/Semester 1/Diskretne structure/Predavanje 5.5.excalidraw.md",
-    "Excalidraw/Scribbles .excalidraw.md",
     "Letnik 1/Semester 1/Diskretne structure/Misc. Files/Predikatni_dsvsp-predavanja_4.pdf",
     "Letnik 1/Semester 1/Diskretne structure/Misc. Files/dsvsp-predavanja_mnozice.pdf",
     "Letnik 1/Semester 1/Diskretne structure/Misc. Files",
@@ -240,7 +239,6 @@
     "Letnik 1/Semester 1/Uvod v rač/Misc. Files",
     "Letnik 1/Semester 1/Matematika",
     "Letnik 1/Semester 1/Diskretne structure",
-    "Letnik 1/Semester 1/Računalniška arhitektura/Von Neumonov model.canvas",
     "Untitled 1.canvas"
   ]
 }

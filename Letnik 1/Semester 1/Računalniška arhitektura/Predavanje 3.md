@@ -15,7 +15,7 @@ b<sub>i</sub> = {0, 1}
 x = b<sub>n-1</sub> b<sub>n-2</sub> ... b<sub>1</sub> b<sub>0</sub>
 Vrednost(x) = SUM b<sub>i</sub> * 2<sup>i</sup>
 zgled: x = 10110001
-Vrednost(x) = 1 * 2<sup>0</sup> + 0 * 2<sup>1</sup> + 0 * 2<sup>2</sup> + 0 * 2<sup>3</sup> + 1 * 2<sup>4</sup> + 1 * 2<sup>5</sup> + 1 * 2<sup>6</sup> +0 * 2<sup>7</sup> + 0 * 2<sup>8</sup>
+Vrednost(x) = 1 * 2<sup>0</sup> + 0 * 2<sup>1</sup> + 0 * 2<sup>2</sup> + 0 * 2<sup>3</sup> + 1 * 2<sup>4</sup> + 1 * 2<sup>5</sup> + 0 * 2<sup>6</sup> + 1 * 2<sup>7</sup> + 0 * 2<sup>8</sup>
 
 **2. predznačena števila**
 Poglej prejšnje predavanje

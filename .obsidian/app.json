@@ -24,5 +24,11 @@
     "editor:configure-toolbar",
     "ink:create-handwritten-section",
     "ink:create-drawing-section"
-  ]
+  ],
+  "pdfExportSettings": {
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  }
 }

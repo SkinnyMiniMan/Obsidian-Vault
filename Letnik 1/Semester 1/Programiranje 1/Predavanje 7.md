@@ -111,3 +111,11 @@ Lahko naredimo tudi neskončni generator z while True
 count v itertools šteje, lahko naredimo count(2) in šteje od 2 naprej
 
 zip je tudi generator
+
+obstaja iter(), ki nam vrne elemente po vrsti z next, npr.
+```python
+t = iter("Cilka")
+next(t)
+```
+kadar delaš krajše funkcije in je iterator edini argument funkcije lahko izpustiš []
+če lahko to narediš je velikokrat bolj učinkovito ker včasih ne naredi celega seznama

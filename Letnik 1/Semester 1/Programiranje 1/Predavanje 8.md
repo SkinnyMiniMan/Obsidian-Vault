@@ -35,3 +35,24 @@ meti[0].append(1)
 print(meti)
 print(meti[0] is meti[1])
 ```
+
+
+
+```run-python
+a = "Ana"
+b = "Ana"
+print(a is b)#to dela ker nizov ne more spreminjat
+
+a = "Ana"
+b = "An"
+b = b + "a"
+print(a is b)
+
+a = "Ana"
+b = "An"
+b += "a" #včasih naredi goljufijo tukaj in spremeni niz, ampak le če ga noben ne gleda
+print(a is b)
+```
+
+`is` ni isto kot `==`
+delaj pa to `x is None`

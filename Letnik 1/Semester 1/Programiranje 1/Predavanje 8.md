@@ -56,3 +56,37 @@ print(a is b)
 
 `is` ni isto kot `==`
 delaj pa to `x is None`
+
+```run-python
+def f(s, x):
+	s.append(1)
+	x = 5
+
+p = [4, 5, 6]
+t = 10
+
+f(p, t)
+print(p)
+print(t)
+```
+funkcija p in t poveže na s in x, p-ju (tudi s-ju) appenda 1, t-ju pa ne stori nič, x-u priredi vrednost iz 10 na 5
+
+aka. funkciji se prenašajo objekti
+FUNKCIJA NE SME SPREMINJAT VREDNOSTI SVOJIH ARGUMENTOV!!
+RAZEN ČE JE TO NJEN NAMEN!!!
+
+funkcija najprej preveri lokalne spremenljivke, nato globalne (shadowing, ker zasenči globalni x)
+
+`s = s.copy()`, tako ne moreš pokvarit s-ja
+
+"V vzgojenih jezikih so funkcije prvo razredni elementi"
+```python
+def f(t, s):
+	return t(s)
+	
+def t(x):
+	return min(x)
+```
+funkcije lahko sprejemajo in vrnejo karkoli, tudi tip (`int`, `float`), modul (`math`)...
+aka. funkcija kot argument dobi objekt, ne dobi kopije objekta, pointerja na objekt...
+to je pa zato ker večine stvari ne moreš kopirat (moduli, tipi...)

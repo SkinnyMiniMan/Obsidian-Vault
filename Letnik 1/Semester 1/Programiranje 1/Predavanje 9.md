@@ -30,3 +30,13 @@ relativna so brez
 .. -> pojdi en direktorij gor
 ../.. -> pojdi 2 direktorija gor
 skoraj vedno uporabi relativno pot
+
+na windowsing moras vcasih:
+`open("planeti.txt", enocoding="utf-8")`
+
+če hočem pisat file:
+`f = open("porocilo.txt, "w", encoding=="cp1250")`
+`f.write("Jože je pojedel vse čevapčiče, požeruh!")`
+`f.close()`
+`f.open("porocilo.txt").read()` -> če tukaj ne napišem encodinga lahko pride do frke
+

@@ -61,6 +61,24 @@ dvojni narekovanji ("" tekst "") naredijo večlinijski niz
 ```run-python
 f = 20
 c = (f - 32) * 5 / 9
-print(f"{f} Farenheitov je {c:2} Celzijev")
+print(f"{f:10} Farenheitov je {c:25} Celzijev")
 ```
 f izpiše na 10 mest, c pa na 25 mest
+
+```run-python
+f = 20
+c = (f - 32) * 5 / 9
+print(f"{f} Farenheitov je {c:.2f} Celzijev")
+```
+obstajajo formati: f, g, x(šestnajstiško), o(osmiško), b(dvojiško)....
+ponavadi tekst poravna na levo, številke na desno, lahko dodaš < ali > da poravna tekst drugam
+pred < ali > znak lahko daš nek znak ki ti ga bo dalo odspredaj
+
+```run-python
+f = 20
+c = (f - 32) * 5 / 9
+print(f"{f:.<10} Farenheitov je {c:6.2f} Celzijev")
+```
+namesto da jih prinatm jih lahko pišem v datoteko
+{kaj izpišem : kako izpišem}
+to je string formating (lahko pogoogleaš)

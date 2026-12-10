@@ -40,3 +40,27 @@ na windowsing moras vcasih:
 `f.close()`
 `f.open("porocilo.txt").read()` -> če tukaj ne napišem encodinga lahko pride do frke
 
+```python
+ord("a") #97
+chr(97) #a
+chr(7) #to je pisk for some reason
+chr(10) #line feed, nova vrsta
+chr(13) #carrige retain, pišeeno čez drugo
+chr(8) #del
+```
+.write zahteva nize, stvari ne pišejo sproti, ampak kadar zapremo, če "škatlica" z nezaprto datoteko izgubi vse "relacije", potem se datoteka zapre (in zapiše stvari ki še niso zapisane)
+če odpremo ponovno datoteko z .open("porocilo.txt, "w") potem pobriše kar je v poročilu
+
+```run-python
+f = 20
+c = (f - 32) * 5 / 9
+print(f"{f} Farenheitov je {c} Celzijev")
+```
+dvojni narekovanji ("" tekst "") naredijo večlinijski niz
+
+```run-python
+f = 20
+c = (f - 32) * 5 / 9
+print(f"{f} Farenheitov je {c:2} Celzijev")
+```
+f izpiše na 10 mest, c pa na 25 mest

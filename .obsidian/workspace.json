@@ -13,12 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 3.md",
+                "file": "Letnik 1/Semester 1/Programiranje 1/Predavanje 9.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Predavanje 3"
+              "title": "Predavanje 9"
+            }
+          },
+          {
+            "id": "9043d4703cee176c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Letnik 1/Semester 1/Programiranje 1/Predavanje 9.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Predavanje 9"
             }
           },
           {
@@ -27,16 +41,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Letnik 1/Semester 1/Programiranje 1/Predavanje 8.md",
+                "file": "Letnik 1/Semester 1/Programiranje 1/Predavanje 9.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Predavanje 8"
+              "title": "Predavanje 9"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -207,17 +220,18 @@
       "html-font-toolbar:Toggle HTML font toolbar": false
     }
   },
-  "active": "4c813f44f4637cc8",
+  "active": "3c681b37c50d5a8a",
   "lastOpenFiles": [
-    "Letnik 1/Semester 1/Programiranje 1/Predavanje 7.md",
+    "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 3.md",
+    "Letnik 1/Semester 1/Programiranje 1/Predavanje 9.md",
     "Letnik 1/Semester 1/Programiranje 1/Predavanje 8.md",
+    "Letnik 1/Semester 1/Programiranje 1/Predavanje 7.md",
     "Excalidraw/Turingova koza.excalidraw.md",
     "Excalidraw/Predavanje 7.excalidraw.md",
     "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 7.excalidraw.md",
     "Excalidraw/Predavanje 2 2026-10-15 16.22.35.excalidraw.md",
     "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 5 + 6.excalidraw.md",
     "Plavajoča vejica.md",
-    "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 3.md",
     "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 2.md",
     "Letnik 1/Semester 1/Računalniška arhitektura/Predavanje 1.md",
     "Letnik 1/Semester 1/Računalniška arhitektura/Vaja 1.excalidraw.md",
@@ -247,7 +261,6 @@
     "Ra/1794491418127_Screenshot_20261112-144643~2.jpg",
     "Ra/1794491411112_Screenshot_20261112-144749~2.jpg",
     "Ra",
-    "Letnik 1/Semester 1/Uvod v rač/Vaja 6.excalidraw.md",
     "Letnik 1/Semester 1/Diskretne structure/Misc. Files/Predikatni_dsvsp-predavanja_4.pdf",
     "Letnik 1/Semester 1/Diskretne structure/Misc. Files/dsvsp-predavanja_mnozice.pdf",
     "Letnik 1/Semester 1/Diskretne structure/Misc. Files",

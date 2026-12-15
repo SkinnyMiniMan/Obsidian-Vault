@@ -81,4 +81,4 @@ print(f"{f:.<10} Farenheitov je {c:6.2f} Celzijev")
 ```
 namesto da jih prinatm jih lahko pišem v datoteko
 {kaj izpišem : kako izpišem}
-to je string formating (lahko pogoogleaš)
+to je string form2

@@ -104,3 +104,7 @@ def stevilo_razporedov(n):#Fibonaci ball
 
 print(stevilo_razporedov(15))
 ```
+
+```python
+
+```

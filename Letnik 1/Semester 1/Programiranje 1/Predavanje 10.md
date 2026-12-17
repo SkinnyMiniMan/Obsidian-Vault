@@ -41,3 +41,29 @@ def sami_sodi(s):
 		return False
 	return sami_sodi(ostanek)
 ```
+
+Boljše verzije prejšnjih funkcij
+```python
+def sodi_lihi(s):
+	return s == [] or s[0] % 2 == 0 and lihi_sodi(s[1:])
+
+def lihi_sodi(s):
+	return s == [] or s[0] % 2 == 1 and sodi_lihi(s[1:])
+
+#Rekurzivno
+def sami_sodi(s):
+	if s == [] or s[0] % 2 == 0 and sami_sodi(s[1:])
+
+#Funkcijsko
+def sami_sodi(s):
+	return all(x % 2 == 0 for x in s)
+
+#Postopkovno
+def sami_sodi(s):
+	for x in s:
+		if x % 2 == 1:
+			return False
+	return True
+```
+
+

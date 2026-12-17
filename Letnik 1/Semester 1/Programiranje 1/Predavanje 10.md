@@ -67,3 +67,40 @@ def sami_sodi(s):
 ```
 
 
+```python
+def prvo_sodo(s):
+	if s == []:
+		return None
+	if s[0] % 2 == 0:
+		return s[0]
+	return prvo_sodo(s[1:])
+```
+
+```python
+def zadnji_štajerc(s):  
+    if s == []:  
+        return None  
+    zšvos = zadnji_štajerc(s[1:])  
+    if zšvos != None:  
+        return zšvos  
+    if s[0] % 2 == 0:  
+        return s[0]  
+    return None
+    
+  
+def vsota(s):  
+    if s == []:  
+        return 0  
+    return s[0] + vsota(s[1:])
+```
+
+```run-python
+def stevilo_razporedov(n):#Fibonaci ball
+	if n == 1:
+		return 2
+	if n == 0:
+		return 1
+	return stevilo_razporedov(n-1) + stevilo_razporedov(n-2)
+
+print(stevilo_razporedov(15))
+```

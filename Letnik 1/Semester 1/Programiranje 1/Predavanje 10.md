@@ -105,6 +105,23 @@ def stevilo_razporedov(n):#Fibonaci ball
 print(stevilo_razporedov(15))
 ```
 
+Imena v rodbini (jaz sem Barbara):
 ```python
+def imena(oseba):
+	s = [oseba]
+	for otrok in rodbina[osebe]:
+		s += imena(otrok)
+	return s
+```
+ni dobro imeti globalne spremenljivke v katero boš shranjeval, ker jo boš moral vsakič brisat, drugače bodo napake.
+še en način:
+```python
+def imena2(oseba, s)
+	s.append(oseba)
+	for otrok in rodbina[oseba]:
+		imena2(otrok, s)
 
+obiskovalci = []
+imena2("Elizabeta", obiskovalci)
+print(obiskovalci)
 ```
